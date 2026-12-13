@@ -1,0 +1,42 @@
+Package: militaRy
+Title: Search and Download Professional Military Education Research
+Version: 0.1.0
+Authors@R:
+    person("Tamir", "Libel", role = c("aut", "cre"),
+           email = "tamirlibel2@gmail.com")
+Description: Searches and downloads the theses and research papers of
+    Professional Military Education (PME) organisations: Air University and
+    Marine Corps University in the United States, the Swedish Defence
+    University, the Finnish National Defence University, the Royal Danish
+    Defence College and the Norwegian Defence University College. Metadata
+    is harvested from the organisations' public repositories ('Primo',
+    'DiVA', 'Doria', 'Esploro' and 'NVA') through their open interfaces,
+    including OAI-PMH, and kept in a local catalogue that can be searched
+    across organisations by keyword, document type, degree level, year and
+    language. Selected documents can then be downloaded one by one or as
+    resumable bulk collections for secondary analysis.
+License: MIT + file LICENSE
+URL: https://github.com/tamirlibel/militaRy_public,
+    https://tamirlibel.github.io/militaRy_public/
+BugReports: https://github.com/tamirlibel/militaRy_public/issues
+Encoding: UTF-8
+Language: en-GB
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.1.0)
+Imports:
+    httr2,
+    jsonlite,
+    tibble
+Suggests:
+    digest,
+    dplyr,
+    httptest2,
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0),
+    withr
+VignetteBuilder: knitr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
+Config/Needs/website: pkgdown

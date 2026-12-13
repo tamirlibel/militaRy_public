@@ -1,0 +1,4 @@
+"url","file","status","content_type"
+"https://www.doria.fi/oai/request?verb=ListRecords&metadataPrefix=kk&set=col_10024_73992","001.xml.gz",200,"application/xml;charset=UTF-8"
+"https://www.doria.fi/oai/request?verb=ListRecords&metadataPrefix=kk&set=col_10024_166881","002.xml",200,"application/xml;charset=UTF-8"
+"https://www.doria.fi/bitstream/10024/74200/1/SM312.pdf","003.pdfstub",200,"application/pdf;charset=UTF-8"

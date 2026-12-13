@@ -1,0 +1,3 @@
+"url","file","status","content_type"
+"https://fhs.diva-portal.org/dice/oai?verb=ListRecords&metadataPrefix=swepub_mods&set=studentThesis","001.xml",200,"text/xml"
+"https://fhs.diva-portal.org/smash/get/diva2:769842/FULLTEXT01.pdf","002.pdfstub",200,"application/pdf"

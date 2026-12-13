@@ -1,0 +1,60 @@
+{
+  "info": {"total": 1, "first": 1, "last": 1},
+  "docs": [
+    {
+      "context": "L",
+      "adaptor": "Local Search Engine",
+      "@id": "https://na91.alma.exlibrisgroup.com/primaws/rest/pub/pnxs/L/9912345670006836",
+      "pnx": {
+        "display": {
+          "mms": ["9912345670006836"],
+          "title": ["Example Air University paper"],
+          "creator": ["Doe, Jane"],
+          "creationdate": ["2024"],
+          "type": ["dissertation"],
+          "subject": ["Air power"]
+        },
+        "control": {
+          "recordid": ["alma9912345670006836"],
+          "sourcerecordid": ["9912345670006836"],
+          "sourceid": "alma",
+          "sourcesystem": ["01AUL_INST"]
+        },
+        "addata": {"notes": ["Includes references."]},
+        "sort": {"creationdate": ["2024"]}
+      },
+      "delivery": {
+        "bestlocation": {
+          "availabilityStatus": "available",
+          "libraryCode": "AUL",
+          "mainLocation": "Air University Library",
+          "subLocation": "Documents",
+          "callNumber": "M-U 123"
+        },
+        "holding": [{"availabilityStatus": "available"}],
+        "electronicServices": null,
+        "additionalElectronicServices": null,
+        "quickAccessService": null,
+        "deliveryCategory": ["Alma-P", "Alma-D"],
+        "serviceMode": ["ovp", "Viewit"],
+        "availability": ["available_in_library", "not_restricted"],
+        "availabilityLinks": ["detailsgetit1"],
+        "GetIt1": [
+          {
+            "category": "Alma-P",
+            "links": [
+              {
+                "isLinktoOnline": false,
+                "getItTabText": "service_getit",
+                "link": "OVP"
+              }
+            ]
+          }
+        ],
+        "link": [],
+        "hasD": true
+      }
+    }
+  ],
+  "facets": []
+}

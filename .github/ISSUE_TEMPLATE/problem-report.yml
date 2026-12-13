@@ -1,0 +1,71 @@
+name: Problem report
+description: Report a reproducible problem with installing militaRy, updating the catalogue, searching or downloading.
+title: "[Problem]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a problem. Do not attach downloaded documents,
+        credentials, private paths, or temporary signed URLs.
+  - type: input
+    id: version
+    attributes:
+      label: militaRy version
+      description: Output of packageVersion("militaRy").
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and R version
+      placeholder: Windows 11, R 4.6.0
+    validations:
+      required: true
+  - type: dropdown
+    id: function
+    attributes:
+      label: Where the problem happens
+      options:
+        - Installing the package
+        - list_providers()
+        - update_catalogue()
+        - search_documents()
+        - download_documents()
+        - bulk_download()
+        - download_status()
+        - catalogue_info() or clear_catalogue()
+    validations:
+      required: true
+  - type: input
+    id: provider
+    attributes:
+      label: Provider
+      description: The provider code from list_providers(), if the problem involves one.
+      placeholder: NDUC
+  - type: textarea
+    id: code
+    attributes:
+      label: Minimal reproducible code
+      render: R
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour and complete error
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Catalogue or download information
+      description: Output of catalogue_info() or download_status(), if relevant. Redact personal paths and private information.

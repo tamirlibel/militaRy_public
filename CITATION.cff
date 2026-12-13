@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use militaRy in research, please cite the software and the original repositories used."
+type: software
+title: "militaRy: Search and Download Professional Military Education Research"
+version: 0.1.0
+authors:
+  - given-names: "Tamir"
+    family-names: "Libel"
+    email: "tamirlibel2@gmail.com"
+license: MIT
+repository-code: "https://github.com/tamirlibel/militaRy_public"
+url: "https://tamirlibel.github.io/militaRy_public/"
+abstract: >-
+  An R package that searches and downloads the theses and research papers of
+  Professional Military Education (PME) organisations in the United States,
+  Sweden, Finland, Denmark and Norway. Metadata is harvested from the
+  organisations' public repositories into a local catalogue that can be
+  searched across organisations; selected documents can be downloaded one by
+  one or as resumable bulk collections for secondary analysis.

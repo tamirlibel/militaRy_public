@@ -1,0 +1,28 @@
+# Harvested data and downloads never belong in the repository
+*.sqlite
+*.sqlite-*
+*.rds
+*.csv
+*.pdf
+*.zip
+*.tar.gz
+*.7z
+*.log
+*.tmp
+
+# R and RStudio
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+..Rcheck/
+.Rcheck/
+
+# Rendered output
+README.html
+docs/
+
+# OS and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store

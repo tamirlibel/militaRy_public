@@ -1,0 +1,97 @@
+name: Request a new provider
+description: Suggest a PME organisation or repository that militaRy should search and download from.
+title: "[Provider]: "
+labels:
+  - new-provider
+body:
+  - type: markdown
+    attributes:
+      value: |
+        militaRy only adds providers whose metadata and files are openly
+        available and can be harvested through a documented public interface
+        without logging in or getting past access controls. The answers below
+        help check that before any work starts.
+  - type: input
+    id: organisation
+    attributes:
+      label: Organisation
+      description: The PME organisation whose theses or papers you want included.
+      placeholder: Baltic Defence College
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      placeholder: Estonia
+    validations:
+      required: true
+  - type: input
+    id: repository
+    attributes:
+      label: Repository URL
+      description: The public page where the documents are listed.
+      placeholder: https://www.example.edu/repository
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Repository platform, if known
+      options:
+        - DSpace
+        - DiVA
+        - Esploro
+        - Primo / Alma
+        - Pure
+        - EPrints
+        - Islandora / Fedora
+        - Custom website
+        - Don't know
+    validations:
+      required: true
+  - type: dropdown
+    id: interface
+    attributes:
+      label: Machine-readable interface
+      description: Is there an OAI-PMH endpoint, an API, or only web pages?
+      options:
+        - OAI-PMH endpoint
+        - Documented API
+        - Only web pages
+        - Don't know
+    validations:
+      required: true
+  - type: input
+    id: endpoint
+    attributes:
+      label: Interface URL, if known
+      placeholder: https://www.example.edu/oai/request?verb=Identify
+  - type: checkboxes
+    id: document_types
+    attributes:
+      label: What kinds of documents does it hold?
+      options:
+        - label: Student theses or dissertations
+        - label: Research or staff papers
+        - label: Reports or working papers
+        - label: Articles or books
+  - type: checkboxes
+    id: access
+    attributes:
+      label: Access
+      options:
+        - label: Metadata (titles, abstracts) is visible without logging in
+          required: true
+        - label: Full-text files can be downloaded without logging in
+        - label: The repository's terms of use allow automated harvesting
+  - type: input
+    id: size
+    attributes:
+      label: Approximate number of documents
+      placeholder: about 2,000 theses since 2005
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Languages, collections worth including or excluding, contact people at the organisation.

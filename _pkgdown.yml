@@ -1,0 +1,38 @@
+url: https://tamirlibel.github.io/militaRy_public/
+
+template:
+  bootstrap: 5
+
+home:
+  title: militaRy
+  description: >
+    Search and download theses and research papers from Professional Military
+    Education organisations.
+
+navbar:
+  structure:
+    left: [intro, reference, articles, news]
+    right: [search, github]
+
+articles:
+  - title: Using militaRy
+    contents:
+      - building-a-corpus
+      - providers
+      - responsible-use
+
+reference:
+  - title: Find documents
+    contents:
+      - list_providers
+      - update_catalogue
+      - search_documents
+  - title: Download documents
+    contents:
+      - download_documents
+      - bulk_download
+      - download_status
+  - title: Manage the catalogue
+    contents:
+      - catalogue_info
+      - clear_catalogue
